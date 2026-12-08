@@ -4,6 +4,8 @@ mounts:
   data/work/lvm: /mnt/home/sdssv/ceph/work/lvm/
   data/work/mwm: /mnt/home/sdssv/ceph/work/scifest/
   data/release: /mnt/home/sdssv/ceph/release/
+  data/release/ipl-4: /mnt/home/sdssv/ceph/work/ipl-4/
+  data/release/ipl-5: /mnt/home/sdssv/ceph/work/ipl-5/
   data/sandbox: /mnt/home/sdssv/ceph/work/sandbox/
 mem: 100G
 users:
