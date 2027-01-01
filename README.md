@@ -101,6 +101,16 @@ See the [LVM notebooks README](notebooks/lvm/README.md) for more detailed descri
 | [![](https://img.shields.io/badge/launch-Jupyter-F37626?logo=jupyter&logoColor=white)](https://sdsc-binder.flatironinstitute.org/hub/user-redirect/lab/tree/notebooks/lvm/dr20/lvm_dr20_read_model_tutorial.ipynb) | **Read Model Tutorial**: Read an LVM DR20 DAP model file and visualise the reconstructed spectral components, by _Sebastian F. Sanchez and the LVM team_ |
 | [![](https://img.shields.io/badge/launch-Jupyter-F37626?logo=jupyter&logoColor=white)](https://sdsc-binder.flatironinstitute.org/hub/user-redirect/lab/tree/notebooks/lvm/dr20/lvm_dr20_read_model_tutorial_documented_v2.ipynb) | **Read Model Tutorial (Detailed)**: A more heavily documented version of the DR20 model-file reading tutorial, by _Sebastian F. Sanchez and the LVM team_ |
 
+### DAP 2.1.6 tutorials (MWM-LVM workshop, January 2027)
+| Launch | Notebook |
+|---|---|
+| [![](https://img.shields.io/badge/launch-Jupyter-F37626?logo=jupyter&logoColor=white)](https://sdsc-binder.flatironinstitute.org/hub/user-redirect/lab/tree/notebooks/lvm/dap_216/1_quick_start.ipynb) | **Quick Start**: Open a DAP 2.1.6 file and make maps, velocities, and line ratios of the Helix Nebula. Start here, by _Sebastian F. Sanchez and the LVM team_ |
+| [![](https://img.shields.io/badge/launch-Jupyter-F37626?logo=jupyter&logoColor=white)](https://sdsc-binder.flatironinstitute.org/hub/user-redirect/lab/tree/notebooks/lvm/dap_216/2_helix_nebula.ipynb) | **Helix Nebula**: Integrated fluxes, flux estimators, dust, and radial profiles, by _Sebastian F. Sanchez and the LVM team_ |
+| [![](https://img.shields.io/badge/launch-Jupyter-F37626?logo=jupyter&logoColor=white)](https://sdsc-binder.flatironinstitute.org/hub/user-redirect/lab/tree/notebooks/lvm/dap_216/3_spectra_and_models.ipynb) | **Spectra and Models**: Read a DAP MODEL file — spectra, residuals, and the spectrum of the gas, by _Sebastian F. Sanchez and the LVM team_ |
+| [![](https://img.shields.io/badge/launch-Jupyter-F37626?logo=jupyter&logoColor=white)](https://sdsc-binder.flatironinstitute.org/hub/user-redirect/lab/tree/notebooks/lvm/dap_216/4_m33_mosaic.ipynb) | **M33 Mosaic**: Join two exposures of a galaxy — rotation, ionization, and abundances, by _Sebastian F. Sanchez and the LVM team_ |
+| [![](https://img.shields.io/badge/launch-Jupyter-F37626?logo=jupyter&logoColor=white)](https://sdsc-binder.flatironinstitute.org/hub/user-redirect/lab/tree/notebooks/lvm/dap_216/5_stars.ipynb) | **Stars in the LVM Fibers**: Find the Gaia stars in the fibers, compare their parameters, and learn when they cannot be used, by _Sebastian F. Sanchez and the LVM team_ |
+| [![](https://img.shields.io/badge/launch-Jupyter-F37626?logo=jupyter&logoColor=white)](https://sdsc-binder.flatironinstitute.org/hub/user-redirect/lab/tree/notebooks/lvm/dap_216/6_install_and_run.ipynb) | **Install and Run the DAP**: Install and run the Python and Rust versions, and compare the results, by _Sebastian F. Sanchez and the LVM team_ |
+
 ### `spectracles` (spectrospatial modelling)
 
 #### Single emission line tutorial

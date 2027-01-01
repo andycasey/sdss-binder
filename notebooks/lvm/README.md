@@ -18,6 +18,17 @@ These notebooks download their data from the SAS, which needs the SDSS collabora
 - **[dr20/lvm_dr20_read_model_tutorial.ipynb](dr20/lvm_dr20_read_model_tutorial.ipynb)**: How to read an LVM DR20 DAP model file (Helix Nebula example) and visualize the reconstructed spectral components: observed spectrum, stellar-continuum model, gas-emission models, joint models, and residuals.
 - **[dr20/lvm_dr20_read_model_tutorial_documented_v2.ipynb](dr20/lvm_dr20_read_model_tutorial_documented_v2.ipynb)**: A more heavily documented version of the DR20 model-file reading tutorial, explaining the FITS structure and each model component (stellar continuum, parametric and non-parametric gas, residuals, and combined models).
 
+## DAP 2.1.6 tutorials (`dap_216/`)
+
+Tutorials of the MWM-LVM workshop (January 2027), with products of the DAP 2.1.6 made from public DR20 frames. The data are downloaded without a password. See the [README](dap_216/README.md). All by _Sebastian F. Sanchez and the LVM team_.
+
+- **[dap_216/1_quick_start.ipynb](dap_216/1_quick_start.ipynb)**: Open a DAP 2.1.6 file and make maps, velocities, and line ratios of the Helix Nebula. Start here.
+- **[dap_216/2_helix_nebula.ipynb](dap_216/2_helix_nebula.ipynb)**: Integrated fluxes, flux estimators, dust, and radial profiles.
+- **[dap_216/3_spectra_and_models.ipynb](dap_216/3_spectra_and_models.ipynb)**: Read a DAP MODEL file — spectra, residuals, and the spectrum of the gas.
+- **[dap_216/4_m33_mosaic.ipynb](dap_216/4_m33_mosaic.ipynb)**: Join two exposures of a galaxy — rotation, ionization, and abundances.
+- **[dap_216/5_stars.ipynb](dap_216/5_stars.ipynb)**: Find the Gaia stars in the fibers, compare their parameters, and learn when they cannot be used.
+- **[dap_216/6_install_and_run.ipynb](dap_216/6_install_and_run.ipynb)**: Install and run the Python and Rust versions, and compare the results.
+
 ## `spectracles` (spectrospatial modelling)
 
 Notebooks using the [`spectracles`](https://github.com/thomashilder/spectracles) library for joint spectral-spatial modelling of emission lines in LVM IFU data. `spectracles` models spectral quantities (e.g., line flux, radial velocity, velocity dispersion) as continuous fields on the sky using accelerated Gaussian Processes and JAX. See Hilder+2026 for details.
